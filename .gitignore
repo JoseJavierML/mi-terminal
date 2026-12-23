@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Claves: nunca se suben
+.env
+.env.*
+!.env.example
